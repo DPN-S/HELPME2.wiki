@@ -1,5 +1,5 @@
 WELCOME! 
-command FOR BOT DISCORD MUSIC
+command FOR BOT DISCORD MUSIC - - - =
 #blacklist, #clean
 #clear, #disconnect
 #id, #joinserver
