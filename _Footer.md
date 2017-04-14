@@ -12,9 +12,6 @@ Albert_Einstein#0730
 Vortex sorrows#4820
 
 TEAM: DPN-S
-email:
-vortex sorrows
-vortexamol@gmail.com
--
+email:- 
 team
 podect.999@gmail.com
